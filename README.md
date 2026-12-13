@@ -59,7 +59,7 @@
 
 ```bash
 git clone https://github.com/LULUVERSE/books.git
-cd your-repo
+cd books
 ```
 
 ### 只下载单本书
